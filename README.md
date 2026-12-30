@@ -1,6 +1,6 @@
 # Hangs Level
 
-A hanging mobile made of words: https://dylanbotler.github.io/hangs-level/
+A hanging mobile made of words: https://dylanbotler.com/hangs-level/
 
 A weighs 1, B weighs 2, and so on to Z, which weighs 26. Hang up a word and it leans to one side. Hang other words from its letters until everything is level.
 
