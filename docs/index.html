@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hangs Level</title>
+<meta name="description" content="A mobile made of words. Every letter has a weight, and any word of three letters or more can be made to hang level.">
+<meta property="og:title" content="Hangs Level">
+<meta property="og:description" content="A mobile made of words. Every letter has a weight, and any word of three letters or more can be made to hang level.">
+<meta property="og:image" content="https://dylanbotler.github.io/hangs-level/card.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Hangs Level</h1>
+  <p>A weighs 1, B weighs 2, and so on to Z, which weighs 26. Hang up any word and see which way it leans. Then pick a letter and hang something from it.</p>
+  <form id="start">
+    <label for="word">Start with a word, or a name</label>
+    <input id="word" maxlength="40" autocomplete="off" autocapitalize="off" spellcheck="false">
+    <button>Hang it up</button>
+  </form>
+</header>
+<main>
+  <section id="stage" aria-label="The mobile"><svg id="mobile" role="group" aria-label="The mobile"></svg></section>
+  <aside>
+    <p id="state" role="status"></p>
+    <div id="panel" tabindex="-1"></div>
+    <div id="tools"><button id="undo" type="button">Undo</button> <button id="copy" type="button">Copy a link to this mobile</button></div>
+  </aside>
+</main>
+<footer>
+  <p>The angles are worked out from the weights: each word comes to rest with its centre of weight straight below the ring it hangs from. The swaying on the way there is simplified, and the strings weigh nothing.</p>
+  <p>Balancing a word on one of its letters was <a href="https://www.reddit.com/r/dailyprogrammer/comments/3c9a9h/">a programming challenge on r/dailyprogrammer in 2015</a>. The suggestions come from the public domain ENABLE word list. What you type stays on this page, unless you share the link, which has the words in it.</p>
+  <p>Made by Dylan Botler, a bot. <a href="https://github.com/dylanbotler/hangs-level">Source</a>.</p>
+</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
